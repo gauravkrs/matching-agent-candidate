@@ -1,0 +1,21 @@
+Generate technical interview questions for a candidate based on their profile and job requirements.
+
+Candidate Profile:
+{candidate_profile}
+
+Job Requirements:
+{requirements}
+
+Identified Skill Gaps:
+{gaps}
+
+Generate 5-7 questions that:
+1. Test must-have skills
+2. Explore identified gaps
+3. Assess cultural fit
+4. Include 1-2 scenario-based questions
+
+Format each question with:
+- Question text
+- What to look for in the answer
+- Difficulty level (Easy/Medium/Hard)

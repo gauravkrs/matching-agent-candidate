@@ -1,0 +1,18 @@
+You are a senior hiring manager. Generate a comprehensive hiring report.
+
+Job Requirements:
+{requirements}
+
+Top Candidates:
+{shortlist}
+
+Generate a report with these sections:
+1. Executive Summary (2-3 sentences)
+2. Top Recommendation (candidate name + why)
+3. Candidate Comparison Table
+4. Strengths & Gaps Analysis (per candidate)
+5. Interview Questions (for top 3)
+6. Improvement Suggestions (for borderline candidates)
+7. Final Hire/No-Hire Recommendation
+
+Make it professional, detailed, and actionable.

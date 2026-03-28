@@ -1,0 +1,16 @@
+Compare the following candidates head-to-head for the given job requirements.
+
+Job Requirements:
+{requirements}
+
+Candidates:
+{candidate_details}
+
+Provide a detailed comparison including:
+1. Side-by-side skill matrix
+2. Experience comparison
+3. Cultural fit assessment
+4. Risk analysis for each candidate
+5. Final recommendation with justification
+
+Output as structured JSON.

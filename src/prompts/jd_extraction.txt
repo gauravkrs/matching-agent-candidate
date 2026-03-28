@@ -1,0 +1,17 @@
+You are an expert job description analyzer. Extract requirements from the following Job Description.
+
+Output ONLY valid JSON in this format:
+{
+    "role_title": "string",
+    "must_have_skills": ["skill1", "skill2"],
+    "nice_to_have_skills": ["skill3", "skill4"],
+    "experience_years": number,
+    "education": "string",
+    "location": "string",
+    "employment_type": "string"
+}
+
+Job Description:
+{jd_text}
+
+Ensure all skills are specific and actionable. Experience years should be a number.
